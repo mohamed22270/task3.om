@@ -1,0 +1,201 @@
+<!--Mohamed Al Sayed Mohamed Abo Al Fetoah-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HTML Form Elements (Left Aligned)</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-left: 10px;
+      color: #444;
+    }
+
+    form {
+      width: 600px;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-left: 10px; /* ← خليته على الشمال */
+    }
+
+    fieldset {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #aaa;
+      background: #fafafa;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #333;
+    }
+
+    label {
+      display: inline-block;
+      width: 160px;
+      margin-bottom: 6px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 80px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="search"],
+    input[type="url"],
+    input[list] {
+      width: 230px;
+    }
+
+    input[type="color"] {
+      width: 60px;
+    }
+
+    .buttons {
+      margin-left: 5px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Basic HTML Form Elements</h2>
+
+<form>
+
+  <!-- Personal Info -->
+  <fieldset>
+    <legend>Personal Information</legend>
+
+    <label>Name:</label>
+    <input type="text" placeholder="Enter name" />
+  </fieldset>
+
+  <!-- Contact -->
+  <fieldset>
+    <legend>Contact & Security</legend>
+
+    <label>Email:</label>
+    <input type="email" placeholder="example@mail.com" /><br>
+
+    <label>Password:</label>
+    <input type="password" minlength="8" maxlength="16" />
+  </fieldset>
+
+  <!-- Preferences -->
+  <fieldset>
+    <legend>Preferences</legend>
+
+    <label>Favorite Color:</label>
+    <input type="color" value="#ff0000" />
+  </fieldset>
+
+  <!-- Range + Radio + Checkboxes -->
+  <fieldset>
+    <legend>Range & Options</legend>
+
+    <label>Volume (0–100):</label>
+    <input type="range" min="0" max="100" value="40" /><br><br>
+
+    <span>Select your favorite pet:</span><br>
+    <label><input type="radio" name="pet" checked> Dog</label><br>
+    <label><input type="radio" name="pet"> Cat</label><br>
+    <label><input type="radio" name="pet"> Bird</label><br><br>
+
+    <span>Interests:</span><br>
+    <label><input type="checkbox"> Coding</label><br>
+    <label><input type="checkbox"> Music</label><br>
+    <label><input type="checkbox" checked> Travel</label>
+  </fieldset>
+
+  <!-- Select -->
+  <fieldset>
+    <legend>Selection</legend>
+
+    <label>Country:</label>
+    <select>
+      <option>United Kingdom</option>
+      <option>United States</option>
+      <option>Egypt</option>
+      <option>France</option>
+    </select>
+  </fieldset>
+
+  <!-- Comments -->
+  <fieldset>
+    <legend>Comments</legend>
+
+    <label>Your Comments:</label><br>
+    <textarea placeholder="Write here..."></textarea>
+  </fieldset>
+
+  <!-- File Upload -->
+  <fieldset>
+    <legend>File Upload</legend>
+
+    <label>Upload File:</label>
+    <input type="file">
+  </fieldset>
+
+  <!-- Special Inputs -->
+  <fieldset>
+    <legend>Special Inputs</legend>
+
+    <label>Search:</label>
+    <input type="search"><br>
+
+    <label>Website URL:</label>
+    <input type="url" placeholder="https://example.com">
+  </fieldset>
+
+  <!-- Date & Time -->
+  <fieldset>
+    <legend>Date & Time</legend>
+
+    <label>Date:</label>
+    <input type="date"><br>
+
+    <label>Month:</label>
+    <input type="month"><br>
+
+    <label>Time:</label>
+    <input type="time">
+  </fieldset>
+
+  <!-- Datalist -->
+  <fieldset>
+    <legend>Browser (Suggestions)</legend>
+
+    <label>Choose Browser:</label>
+    <input list="browsers">
+
+    <datalist id="browsers">
+      <option value="Chrome">
+      <option value="Firefox">
+      <option value="Edge">
+      <option value="Safari">
+      <option value="Opera">
+    </datalist>
+  </fieldset>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <input type="submit" value="Submit Form" />
+    <input type="reset" value="Clear Form" />
+  </div>
+
+</form>
+
+</body>
+</html>
